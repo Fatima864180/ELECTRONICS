@@ -1,0 +1,26 @@
+.env
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Django
+*.log
+db.sqlite3
+
+# React
+node_modules/
+dist/
+
+# IDE
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
